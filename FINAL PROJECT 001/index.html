@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse movies on 266.MP4.">
+  <title>266.MP4 | Browse Movies</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container">
+      <a class="navbar-brand fw-bold" href="#home">266.MP4</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Open navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#browse">Browse Movies</a></li>
+          <li class="nav-item"><a class="nav-link" href="#my-list">My List <span class="count" id="listCount">0</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><button class="theme-toggle" id="themeToggle" type="button">Dark Theme</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home-section" id="home">
+      <div class="container home-content">
+        <p class="eyebrow">WELCOME TO 266.MP4</p>
+        <h1>Stories worth<br><span>watching.</span></h1>
+        <p class="home-description">Explore comedy, action, drama and suspense in one place.</p>
+        <div class="home-actions">
+          <a class="btn btn-wave btn-lg" href="#browse">Browse Movies</a>
+        </div>
+      </div>
+      <div class="home-shade"></div>
+    </section>
+
+    <section class="container section-space" id="trending">
+      <div class="section-heading">
+        <div><p class="eyebrow">POPULAR PICKS</p><h2>Trending now</h2></div>
+        <a href="#browse" class="text-link">Browse Movies</a>
+      </div>
+      <div class="row g-4" id="trendingGrid"></div>
+    </section>
+
+    <section class="section-space catalogue-section" id="browse">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">FIND YOUR NEXT WATCH</p><h2>Browse Movies</h2></div>
+        </div>
+        <div class="search-panel">
+          <label class="form-label" for="searchInput">Search movies</label>
+          <input class="form-control" id="searchInput" type="search" placeholder="Search for a movie title...">
+        </div>
+        <p class="small muted mt-3" id="resultMessage">Fourteen movies available.</p>
+        <div class="row g-4" id="catalogueGrid">
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="Dom and his crew attempt a major heist in Rio while being pursued by a determined federal agent." data-duration="2h 10m" data-genre="Action, Crime, Thriller" data-id="1" data-movie-card data-title="Fast Five" data-trailer="https://www.youtube.com/results?search_query=Fast+Five+2011+official+trailer" data-year="2011">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Fast Five movie poster" class="poster" loading="lazy" src="fast-five.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Action, Crime, Thriller</span>
+                <h3>Fast Five</h3>
+                <p class="movie-meta">2011 &middot; 2h 10m</p>
+                <p class="movie-description">Dom and his crew attempt a major heist in Rio while being pursued by a determined federal agent.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Fast+Five+2011+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="A young man from a Maya village must find a way to protect his family during a dangerous period of upheaval." data-duration="2h 19m" data-genre="Adventure, Drama, Thriller" data-id="2" data-movie-card data-title="Apocalypto" data-trailer="https://www.youtube.com/results?search_query=Apocalypto+2006+official+trailer" data-year="2006">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Apocalypto movie poster" class="poster" loading="lazy" src="apocalypto.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Adventure, Drama, Thriller</span>
+                <h3>Apocalypto</h3>
+                <p class="movie-meta">2006 &middot; 2h 19m</p>
+                <p class="movie-description">A young man from a Maya village must find a way to protect his family during a dangerous period of upheaval.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Apocalypto+2006+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="Two siblings travelling through the countryside encounter a terrifying presence on a quiet road." data-duration="1h 30m" data-genre="Horror, Mystery, Thriller" data-id="10" data-movie-card data-title="Jeepers Creepers" data-trailer="https://www.youtube.com/results?search_query=Jeepers+Creepers+2001+official+trailer" data-year="2001">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Jeepers Creepers movie poster" class="poster" loading="lazy" src="jeepers-creepers.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Horror, Mystery, Thriller</span>
+                <h3>Jeepers Creepers</h3>
+                <p class="movie-meta">2001 &middot; 1h 30m</p>
+                <p class="movie-description">Two siblings travelling through the countryside encounter a terrifying presence on a quiet road.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Jeepers+Creepers+2001+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="A group of young friends in a small town face a frightening mystery connected to a sinister figure." data-duration="2h 15m" data-genre="Horror, Mystery, Thriller" data-id="9" data-movie-card data-title="IT" data-trailer="https://www.youtube.com/results?search_query=IT+2017+official+trailer" data-year="2017">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="IT movie poster" class="poster" loading="lazy" src="it.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Horror, Mystery, Thriller</span>
+                <h3>IT</h3>
+                <p class="movie-meta">2017 &middot; 2h 15m</p>
+                <p class="movie-description">A group of young friends in a small town face a frightening mystery connected to a sinister figure.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=IT+2017+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="A woman travels to Singapore with her boyfriend and discovers that his family is extraordinarily wealthy." data-duration="2h 00m" data-genre="Romance, Comedy, Drama" data-id="8" data-movie-card data-title="Crazy Rich Asians" data-trailer="https://www.youtube.com/results?search_query=Crazy+Rich+Asians+2018+official+trailer" data-year="2018">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Crazy Rich Asians movie poster" class="poster" loading="lazy" src="crazy-rich-asians.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Romance, Comedy, Drama</span>
+                <h3>Crazy Rich Asians</h3>
+                <p class="movie-meta">2018 &middot; 2h 00m</p>
+                <p class="movie-description">A woman travels to Singapore with her boyfriend and discovers that his family is extraordinarily wealthy.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Crazy+Rich+Asians+2018+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="A Hong Kong detective teams up with a Los Angeles police officer to solve a high-profile kidnapping case." data-duration="1h 38m" data-genre="Action, Comedy, Crime" data-id="7" data-movie-card data-title="Rush Hour" data-trailer="https://www.youtube.com/results?search_query=Rush+Hour+1998+official+trailer" data-year="1998">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Rush Hour movie poster" class="poster" loading="lazy" src="rush-hour.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Action, Comedy, Crime</span>
+                <h3>Rush Hour</h3>
+                <p class="movie-meta">1998 &middot; 1h 38m</p>
+                <p class="movie-description">A Hong Kong detective teams up with a Los Angeles police officer to solve a high-profile kidnapping case.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Rush+Hour+1998+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="An FBI agent escorts an important witness on a flight where an unexpected threat puts everyone aboard in danger." data-duration="1h 45m" data-genre="Action, Thriller" data-id="6" data-movie-card data-title="Snakes on a Plane" data-trailer="https://www.youtube.com/results?search_query=Snakes+on+a+Plane+2006+official+trailer" data-year="2006">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Snakes on a Plane movie poster" class="poster" loading="lazy" src="snakes-on-the-plane.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Action, Thriller</span>
+                <h3>Snakes on a Plane</h3>
+                <p class="movie-meta">2006 &middot; 1h 45m</p>
+                <p class="movie-description">An FBI agent escorts an important witness on a flight where an unexpected threat puts everyone aboard in danger.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Snakes+on+a+Plane+2006+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="A South African schoolgirl finds her voice and courage amid student protests and political turmoil." data-duration="1h 57m" data-genre="Drama, Musical" data-id="12" data-movie-card data-title="Sarafina!" data-trailer="https://www.youtube.com/results?search_query=Sarafina+1992+official+trailer" data-year="1992">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Sarafina! movie poster" class="poster" loading="lazy" src="sarafina.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Drama, Musical</span>
+                <h3>Sarafina!</h3>
+                <p class="movie-meta">1992 &middot; 1h 57m</p>
+                <p class="movie-description">A South African schoolgirl finds her voice and courage amid student protests and political turmoil.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Sarafina+1992+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="A priest and a novice investigate an unsettling event at an isolated abbey in Romania." data-duration="1h 36m" data-genre="Horror, Mystery, Thriller" data-id="11" data-movie-card data-title="The Nun" data-trailer="https://www.youtube.com/results?search_query=The+Nun+2018+official+trailer" data-year="2018">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="The Nun movie poster" class="poster" loading="lazy" src="the-nun.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Horror, Mystery, Thriller</span>
+                <h3>The Nun</h3>
+                <p class="movie-meta">2018 &middot; 1h 36m</p>
+                <p class="movie-description">A priest and a novice investigate an unsettling event at an isolated abbey in Romania.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=The+Nun+2018+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="An aspiring writer becomes the centre of attention after pretending to have experienced a major event, but the story becomes difficult to control." data-duration="1h 40m" data-genre="Comedy, Drama" data-id="13" data-movie-card data-title="Not Okay" data-trailer="https://www.youtube.com/results?search_query=Not+Okay+2022+official+trailer" data-year="2022">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Not Okay movie poster" class="poster" loading="lazy" src="not-okay.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Comedy, Drama</span>
+                <h3>Not Okay</h3>
+                <p class="movie-meta">2022 &middot; 1h 40m</p>
+                <p class="movie-description">An aspiring writer becomes the centre of attention after pretending to have experienced a major event, but the story becomes difficult to control.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Not+Okay+2022+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="The Fantastic Four face a powerful cosmic threat while trying to protect their world and the family they have become." data-duration="1h 55m" data-genre="Action, Adventure, Science Fiction" data-id="14" data-movie-card data-title="The Fantastic Four: First Steps" data-trailer="https://www.youtube.com/results?search_query=The+Fantastic+Four+First+Steps+official+trailer" data-year="2025">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="The Fantastic Four: First Steps movie poster" class="poster" loading="lazy" src="the-fantastic-four.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Action, Adventure, Science Fiction</span>
+                <h3>The Fantastic Four: First Steps</h3>
+                <p class="movie-meta">2025 &middot; 1h 55m</p>
+                <p class="movie-description">The Fantastic Four face a powerful cosmic threat while trying to protect their world and the family they have become.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=The+Fantastic+Four+First+Steps+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="In a city where residents of fire, water, land and air live together, an unexpected friendship challenges the rules they have grown up with." data-duration="1h 42m" data-genre="Animation, Adventure, Comedy" data-id="15" data-movie-card data-title="Elemental" data-trailer="https://www.youtube.com/results?search_query=Elemental+2023+official+trailer" data-year="2023">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Elemental movie poster" class="poster" loading="lazy" src="elemental.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Animation, Adventure, Comedy</span>
+                <h3>Elemental</h3>
+                <p class="movie-meta">2023 &middot; 1h 42m</p>
+                <p class="movie-description">In a city where residents of fire, water, land and air live together, an unexpected friendship challenges the rules they have grown up with.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Elemental+2023+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="A hardworking father who cleans pools by day has a secret job hunting vampires to support his family." data-duration="1h 53m" data-genre="Action, Comedy, Fantasy" data-id="16" data-movie-card data-title="Day Shift" data-trailer="https://www.youtube.com/results?search_query=Day+Shift+2022+official+trailer" data-year="2022">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Day Shift movie poster" class="poster" loading="lazy" src="day-shift.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Action, Comedy, Fantasy</span>
+                <h3>Day Shift</h3>
+                <p class="movie-meta">2022 &middot; 1h 53m</p>
+                <p class="movie-description">A hardworking father who cleans pools by day has a secret job hunting vampires to support his family.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Day+Shift+2022+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 movie-column" data-description="A skilled young Comanche hunter protects her people when a dangerous extraterrestrial hunter arrives on the Great Plains." data-duration="1h 40m" data-genre="Action, Science Fiction, Thriller" data-id="17" data-movie-card data-title="Prey" data-trailer="https://www.youtube.com/results?search_query=Prey+2022+official+trailer" data-year="2022">
+            <article class="movie-card">
+              <div class="poster-wrap">
+                <img alt="Prey movie poster" class="poster" loading="lazy" src="prey.jpg">
+              </div>
+              <div class="movie-info">
+                <span class="genre-tag">Action, Science Fiction, Thriller</span>
+                <h3>Prey</h3>
+                <p class="movie-meta">2022 &middot; 1h 40m</p>
+                <p class="movie-description">A skilled young Comanche hunter protects her people when a dangerous extraterrestrial hunter arrives on the Great Plains.</p>
+                <div class="card-actions">
+                  <button class="btn btn-wave" data-action="details" type="button">Details</button>
+                  <a class="btn btn-wave" href="https://www.youtube.com/results?search_query=Prey+2022+official+trailer" target="_blank" rel="noopener">Trailer</a>
+                  <button class="btn btn-secondary" data-action="save" type="button">Add to My List</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="container section-space" id="my-list">
+      <div class="section-heading"><div><p class="eyebrow">SAVED TITLES</p><h2>My List</h2></div></div>
+      <p class="muted" id="emptyList">Your saved titles will appear here.</p>
+      <div class="row g-4" id="myListGrid"></div>
+    </section>
+
+    <section class="about-section section-space" id="about">
+      <div class="container about-inner">
+        <p class="eyebrow">ABOUT THIS PROJECT</p>
+        <h2>Entertainment discovery, made simple.</h2>
+        <p>266.MP4 is a movie catalogue featuring posters, movie details, trailers and a saved list.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><span>+266.MP4@2026</span><span>Discover. Save. Enjoy.</span></div>
+  </footer>
+
+  <div class="modal fade" id="movieModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header"><h2 class="modal-title fs-4" id="modalTitle">Movie details</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
